@@ -92,7 +92,8 @@ address{font-style:normal;font-size:1.2rem;margin-bottom:10px}
 }
 @media (max-width:520px){
   .cards,.why-grid{grid-template-columns:1fr}
-  .hero-photo{height:300px}
+  .hero-photo{height:190px}
+  .hero-text{padding-bottom:96px}
   .hours-visit .card{padding:26px 22px}
   .nav .btn-sm{display:none}.nav{justify-content:center}
 }
